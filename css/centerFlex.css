@@ -1,0 +1,19 @@
+.flex-container {
+    width: 900px;
+    height: 400px;
+    background: lightpink;
+    margin: 0 auto;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+}
+.item {
+    width: 250px;
+    height: 150px;
+    background-color: cornflowerblue;
+    font-size: 3em;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
