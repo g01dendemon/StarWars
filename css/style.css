@@ -41,14 +41,30 @@ nav ul li {
     float: left;
     width: 25%;
 }
+/*.right img {*/
+/*   width: 33%;*/
+/*    height: auto;*/
+/*    float: left;*/
+/*    margin: 1px;*/
+/*    margin-bottom: 2px;*/
+
+/*}*/
+.right table {
+    width: 100%;
+    border-collapse: collapse;
+}
+.right td {
+    padding: 2px;
+}
+
+.right caption {
+    font-size: 2em;
+    font-weight: bold;
+    margin-bottom: 5px;
+}
 .right img {
-   width: 33%;
-    height: auto;
-    float: left;
-    margin: 1px;
-    margin-bottom: 2px;
-
-
+    width: 100%;
+    display: block;
 }
 .right{
     width: 50%;
