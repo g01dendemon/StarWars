@@ -105,3 +105,13 @@ footer .button{
     border-radius: 5px;
 
 }
+
+:root {
+    --primary-color: #eedb00;
+}
+body {
+    font-family: "Poller One", sans-serif;
+    background-image: url("../Images/sky.jpg");
+    color: var(--primary-color);
+    background-attachment: fixed;
+}
